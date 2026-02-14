@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pour Toi ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 🎥 Vidéo en fond -->
+  <video id="bgVideo" autoplay muted loop playsinline class="bg-video">
+    <source src="video.mp4" type="video/mp4">
+    Ton navigateur ne supporte pas la vidéo.
+  </video>
+
+  <!-- Voile sombre pour lisibilité -->
+  <div class="overlay"></div>
+
+  <!-- 🔊 Bouton son -->
+  <button class="sound-btn" onclick="enableSound()">
+    🔊 Activer le son
+  </button>
+
+  <!-- 💌 Message -->
+  <div class="card">
+    <p>
+     Je t’aime ma copine ❤️
+
+Mon amour pour toi ne se résume pas à de simples mots.
+Il est dans mes pensées chaque matin, dans mes prières, dans chaque battement de mon cœur.
+Quand je te regarde, je vois bien plus qu’une copine… je vois une femme précieuse, rare, celle qui touche mon âme.
+
+Avec toi, j’ai appris que l’amour ce n’est pas seulement des moments heureux, mais un lien fort, sincère et vrai.
+Même quand je suis silencieux ,mon cœur parle pour toi.
+Même quand je suis loin, une partie de moi reste toujours près de toi.
+
+Tu es mon calme dans la tempête, ma lumière dans l’ombre, ma force dans les moments difficiles.
+Je t’aime d’un amour profond, respectueux et sincère.
+
+Et quoi qu’il arrive, sache que mon cœur t’a choisie… et il te choisira encore. 💞
+    </p>
+
+    <div class="signature">
+      — Bonne fête de Saint-Valentin 💘
+    </div>
+  </div>
+
+  <!-- 🎯 JS ultra léger -->
+  <script>
+    function enableSound() {
+      const video = document.getElementById("bgVideo");
+      video.muted = false;
+      video.play();
+    }
+  </script>
+
+</body>
+</html>
